@@ -6,7 +6,7 @@ import math             # módulo de funções matemáticas
 width = 160
 height = 134
 
-# Função para realizar amostras e médias
+# Função para realizar amostras e médias 
 def media_amostras(num_amostras):
     # Apaga parte direita do display excepto icon WiFi
     tft.display_set(tft.BLACK, width, 0, 240-width, height-16)
@@ -47,9 +47,6 @@ for n in range(width):
     y.append(round(pixel))
 tft.display_nline(tft.YELLOW, x, y)
 tft.set_wifi_icon(240-16,135-16)
-
-str1 = "t = %.2f" % t
-str2 = "V = %.2f" % v
 
 while tft.working():                                    # Ciclo principal do programa
     but=tft.readButton()
